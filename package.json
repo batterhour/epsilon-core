@@ -1,0 +1,19 @@
+{
+  "name": "epsilon-core",
+  "version": "0.0.1",
+  "description": "Epsilon is a next-generation cryptocurrency providing fast transactions, strong security, and scalable blockchain solutions.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/batterhour/epsilon-core.git"
+  },
+  "author": "noir",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/batterhour/epsilon-core/issues"
+  },
+  "homepage": "https://github.com/batterhour/epsilon-core#readme"
+}
